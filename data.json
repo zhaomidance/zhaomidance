@@ -4,10 +4,25 @@
       "majia": "茄子",
       "ticket": "001",
       "gender": "male",
-      "claimed": false
+      "claimed": true,
+      "claimedAt": 1796726620471
     }
   ],
-  "players": {},
+  "players": {
+    "茄子": {
+      "majia": "茄子",
+      "ticket": "001",
+      "gender": "male",
+      "wish": "",
+      "about": "",
+      "status": "registered",
+      "partner": null,
+      "deposit": 0,
+      "public": false,
+      "matchScore": 0,
+      "registeredAt": 1796726620471
+    }
+  },
   "matches": [],
   "round": 8,
   "stage": "registering",
