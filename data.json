@@ -18,7 +18,8 @@
       "majia": "萝卜",
       "ticket": "003",
       "gender": "male",
-      "claimed": false
+      "claimed": true,
+      "claimedAt": 1796731831328
     }
   ],
   "players": {
@@ -47,6 +48,19 @@
       "public": false,
       "matchScore": 0,
       "registeredAt": 1796730179790
+    },
+    "萝卜": {
+      "majia": "萝卜",
+      "ticket": "003",
+      "gender": "male",
+      "wish": "",
+      "about": "",
+      "status": "registered",
+      "partner": null,
+      "deposit": 0,
+      "public": false,
+      "matchScore": 0,
+      "registeredAt": 1796731831328
     }
   },
   "matches": [],
