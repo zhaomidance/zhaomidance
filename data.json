@@ -1,5 +1,12 @@
 {
-  "whitelist": [],
+  "whitelist": [
+    {
+      "majia": "茄子",
+      "ticket": "001",
+      "gender": "male",
+      "claimed": false
+    }
+  ],
   "players": {},
   "matches": [],
   "round": 8,
@@ -54,5 +61,12 @@
       "done": false
     }
   ],
-  "logs": []
+  "logs": [
+    {
+      "time": "2026-12-08T03:33:02.055Z",
+      "actor": "茄子",
+      "action": "报名门票",
+      "amount": -999
+    }
+  ]
 }
