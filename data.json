@@ -92,7 +92,7 @@
   ],
   "settings": {
     "costs": {
-      "register": 999,
+      "register": 333,
       "release": 1111,
       "forceRelease": 2888
     }
