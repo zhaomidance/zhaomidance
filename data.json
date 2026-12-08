@@ -11,7 +11,8 @@
       "majia": "白菜",
       "ticket": "002",
       "gender": "male",
-      "claimed": false
+      "claimed": true,
+      "claimedAt": 1796730179790
     }
   ],
   "players": {
@@ -27,6 +28,19 @@
       "public": false,
       "matchScore": 0,
       "registeredAt": 1796726620471
+    },
+    "白菜": {
+      "majia": "白菜",
+      "ticket": "002",
+      "gender": "male",
+      "wish": "随便",
+      "about": "随便",
+      "status": "registered",
+      "partner": null,
+      "deposit": 0,
+      "public": false,
+      "matchScore": 0,
+      "registeredAt": 1796730179790
     }
   },
   "matches": [],
