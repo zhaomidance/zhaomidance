@@ -13,6 +13,12 @@
       "gender": "male",
       "claimed": true,
       "claimedAt": 1796730179790
+    },
+    {
+      "majia": "萝卜",
+      "ticket": "003",
+      "gender": "male",
+      "claimed": false
     }
   ],
   "players": {
@@ -112,6 +118,12 @@
     {
       "time": "2026-12-08T11:40:00.898Z",
       "actor": "白菜",
+      "action": "报名门票",
+      "amount": -999
+    },
+    {
+      "time": "2026-12-08T12:09:46.647Z",
+      "actor": "萝卜",
       "action": "报名门票",
       "amount": -999
     }
