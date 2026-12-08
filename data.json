@@ -68,5 +68,12 @@
       "action": "报名门票",
       "amount": -999
     }
-  ]
+  ],
+  "settings": {
+    "costs": {
+      "register": 999,
+      "release": 1111,
+      "forceRelease": 2888
+    }
+  }
 }
